@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenPGP-Schlüssel – Sebastian Michael Möhring</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+    code { background: #f0f2f4; padding: .1em .35em; border-radius: 4px; }
+    pre { background: #f0f2f4; padding: .75rem; border-radius: 6px; overflow-x: auto; }
+    .fpr { font-size: 1.05rem; word-break: break-all; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0d1117; color: #e6edf3; }
+      code, pre { background: #161b22; }
+      a { color: #58a6ff; }
+    }
+  </style>
+</head>
+<body>
+  <h1>OpenPGP-Schlüssel</h1>
+  <p>Öffentlicher Schlüssel von <strong>Sebastian Michael Möhring</strong>, bereitgestellt per Web Key Directory (WKD).</p>
+
+  <h2>Fingerabdruck</h2>
+  <p class="fpr"><code>F45A C6BA F078 937A FF6E&nbsp; 555F 0D02 301C 3FEB 9957</code></p>
+  <p>Schlüssel-ID: <code>0D02301C3FEB9957</code><br>
+     Algorithmus: Ed25519 / Curve25519<br>
+     Gültig bis: 2036-12-19<br>
+     UID: <code>sebastian@moehring.online</code></p>
+
+  <h2>Download</h2>
+  <p><a href="/publickey.asc">publickey.asc</a> (ASCII-armored)</p>
+
+  <h2>Abruf per WKD</h2>
+  <pre>gpg --auto-key-locate clear,wkd --locate-keys sebastian@moehring.online</pre>
+  <p>Vergleiche den angezeigten Fingerabdruck mit dem oben genannten.</p>
+</body>
+</html>
